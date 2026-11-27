@@ -1,0 +1,24 @@
+{
+  "name": "vk-appointment-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A VK community chatbot for booking studio appointments.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "mysql2": "^3.24.6",
+    "node-vk-bot-api": "3.5.0"
+  },
+  "overrides": {
+    "node-vk-bot-api": {
+      "axios": "0.35.0"
+    }
+  }
+}
